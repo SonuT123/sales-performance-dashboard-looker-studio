@@ -49,7 +49,7 @@ which region, sales rep, channel and customer type drive revenue.
 - Target Corporate customers with special offers
 
 ## Project Report
-See [report/Project_Report.pdf](report/Project_Report.pdf)
+See [report/Project_Report.pdf](Sales_Data_Report.pdf)
 
 ## Author
 Sonu kumar singh 

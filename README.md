@@ -7,10 +7,10 @@ An interactive dashboard built in **Looker Studio** to analyse about
 sales channel and customer type.
 
 ## Live Dashboard
-[Click here to view the dashboard](PASTE-YOUR-LOOKER-STUDIO-LINK)
-
+[Click here to view the dashboard](https://datastudio.google.com/reporting/c81e6a56-1ea2-4656-8a11-81a18b9789d1)
 ## Screenshot
-![Dashboard](screenshots/dashboard.png)
+!<img width="1045" height="792" alt="Screenshot 2026-12-19 215323" src="https://github.com/user-attachments/assets/b0900113-9d69-49e2-90c0-1edbe5d32d4e" />
+(screenshots/dashboard.png)
 
 
 ## Problem Statement

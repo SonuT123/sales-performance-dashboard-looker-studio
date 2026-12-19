@@ -52,4 +52,4 @@ which region, sales rep, channel and customer type drive revenue.
 See [report/Project_Report.pdf](report/Project_Report.pdf)
 
 ## Author
-[Your Name] | [LinkedIn / Email]
+Sonu kumar singh 
